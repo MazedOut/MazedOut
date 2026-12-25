@@ -3,7 +3,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Yash Jadhav. Security, forensics and AI. A 3D maze with a yellow route running from an alert to an answer.">
+  <img src="assets/hero-light.svg" width="100%" alt="Yash Jadhav. Security, forensics and AI. A black and white 3D maze over moving coloured light, with a route running from an alert to an answer.">
 </picture>
 </p>
 
@@ -11,7 +11,11 @@ I'm a third-year Cyber Security and Digital Forensics student at Parul Universit
 
 I rank in the top 1% on [TryHackMe](https://tryhackme.com/p/MazedOut) with 350+ rooms completed, and I've responsibly disclosed 8+ vulnerabilities through Bugcrowd, including to Dell, Lenovo and NASA.
 
-[LinkedIn](https://www.linkedin.com/in/yash-jadhav-8191412ba) &nbsp;·&nbsp; [TryHackMe](https://tryhackme.com/p/MazedOut) &nbsp;·&nbsp; [Certificates on Credly](https://www.credly.com/users/yash-jadhav.0ab00b2b)
+<p>
+<a href="https://www.linkedin.com/in/yash-jadhav-8191412ba"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="42" alt="LinkedIn"></picture></a>
+<a href="https://tryhackme.com/p/MazedOut"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-tryhackme-dark.svg"><img src="assets/link-tryhackme-light.svg" height="42" alt="TryHackMe"></picture></a>
+<a href="https://www.credly.com/users/yash-jadhav.0ab00b2b"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-credly-dark.svg"><img src="assets/link-credly-light.svg" height="42" alt="Certificates on Credly"></picture></a>
+</p>
 
 ## Things I've built
 
